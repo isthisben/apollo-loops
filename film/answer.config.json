@@ -1,0 +1,34 @@
+{
+  "id": "answer",
+  "title": "The answer",
+  "mission": 11,
+  "context": "Mission Control",
+  "channels": 1,
+  "width": 1080,
+  "height": 1280,
+  "fps": 30,
+  "duration": 18.8,
+  "posterTime": 7.1,
+  "events": [
+    {"scene": "asc-correction", "feed": "20", "from": 20.15, "to": 28.45},
+    {"scene": "asc-answer", "feed": "20", "from": 24.02, "to": 29.52, "jump": "5m 38s later"},
+    {"scene": "asc-answer", "feed": "20", "from": 38.86, "to": 43.86, "jump": "9 seconds later"}
+  ],
+  "scenes": [
+    {"id": "where", "start": 0, "end": 5.3, "reviewAt": 2.65, "photo": "S69-39593", "crop": [0.5, 0.55, 1.08]},
+    {"id": "turn", "start": 5.3, "end": 8.3, "reviewAt": 6.2, "photo": "as11-40-5881", "crop": [0.5, 0.35, 1.02]},
+    {"id": "subtract", "start": 8.3, "end": 13.8, "reviewAt": 9.7, "photo": "S69-39593", "crop": [0.6, 0.64, 1.5]},
+    {"id": "agreed", "start": 13.8, "end": 18.8, "reviewAt": 17.4, "photo": "as11-40-5927", "crop": [0.5, 0.4, 1]}
+  ],
+  "lines": [
+    [0, 2.1, "Uh, the correction that\nyou’re adding here,"],
+    [2.1, 3.8, "I don’t know where\nthat came from."],
+    [3.8, 5.3, "This, uh, point oh six seven."],
+    [5.3, 8.3, "It’s the Moon’s rotation in\nseven minutes and twenty seconds."],
+    [8.3, 11.65, "Uh, we say subtract the bias."],
+    [11.65, 13.8, "The point oh six seven."],
+    [13.8, 16.55, "All of you guys are\nagreed back there now?"],
+    [16.55, 17.92, "We’re all agreed."],
+    [17.92, 18.8, "Okay."]
+  ]
+}

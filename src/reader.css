@@ -1,0 +1,63 @@
+:root{color-scheme:light;--green:#204d48;--ink:#1d2525;--rust:#983821;--rule:#d6d7ce;--soft:#f5f4ed;--white:#fdfdf9}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.75rem}
+body{max-width:980px;margin:auto;padding:0 clamp(18px,5vw,56px) 96px;background:var(--white);font:17px/1.58 system-ui,-apple-system,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;padding:24px 0 18px;font-size:.9rem;border-bottom:2px solid var(--ink)}
+nav a:first-child{font-weight:620}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+a[href*="index.html#"]{font-variant-numeric:tabular-nums}
+a:hover,a:focus{color:var(--rust)}
+a:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+h1,h2,h3,ol>li>p>strong:first-child,ol>li>strong:first-child{font:normal clamp(1.7rem,3.8vw,2.4rem)/1.16 Georgia,serif;letter-spacing:-.025em}
+h1{font-size:clamp(2.6rem,6.8vw,4.4rem);margin:.55em 0 .22em;letter-spacing:-.04em}
+h2{margin:1.4em 0 .5em}
+h3{margin:1.5em 0 .5em;font-size:clamp(1.34rem,3vw,1.66rem)}
+p{margin:.85em 0}
+p,li{max-width:80ch}
+li{margin:.6em 0}
+li::marker{font-variant-numeric:tabular-nums;color:var(--rust);font-weight:650}
+ol{padding-left:1.65rem}
+ol>li{border-top:1px solid var(--rule);padding:19px 0 15px 3px;margin:0;font-size:.96rem;max-width:100%}
+ol>li>p{margin:0;max-width:100%}
+ol>li>p>strong:first-child,ol>li>strong:first-child{display:inline-block;font-size:clamp(1.45rem,3.5vw,2.04rem);padding-bottom:10px}
+ol>li a[href*="index.html#"]{font-weight:650;color:var(--rust)}
+ul{padding-left:1.25rem}
+hr{margin:4rem 0 2rem;border:0;border-top:2px solid var(--ink)}
+.scroll{overflow-x:auto;margin:1.2em 0;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.45}
+th,td{text-align:left;padding:.6em .7em;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{font-size:.84rem;background:var(--soft)}
+td:first-child,th:first-child,.transcript td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
+.transcript td:first-child,.transcript td:nth-child(2){font-family:ui-monospace,Menlo,monospace;font-size:.84rem}
+.transcript td:nth-child(3){width:21%;color:#52605c}
+.transcript td:nth-child(4){font:1.14rem/1.45 Georgia,serif}
+code,pre{font: .85rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}
+pre{padding:1em;background:var(--soft);overflow:auto}
+footer{margin-top:42px;border-top:1px solid var(--rule);padding:18px 0;display:flex;gap:20px;font-size:.94rem}
+@media(max-width:620px){
+body{font-size:16px}
+.transcript,.transcript tbody{display:block}
+.transcript thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.transcript tr{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:baseline;gap:.45rem .7rem;border-top:1px solid var(--rule);padding:.75rem 0}
+.transcript td{border:0;padding:0}
+.transcript td:nth-child(3){width:auto;font-size:.79rem}
+.transcript td:nth-child(4){grid-column:1/-1}
+li a code{font-size:.79rem}
+th,td{font-size:.84rem;padding:.45rem}
+}
+main>ol:has(.quick-listen){counter-reset:listen;list-style:none;padding-left:0}
+main>ol:has(.quick-listen)>li{position:relative;counter-increment:listen;padding:20px 0 23px 42px}
+main>ol:has(.quick-listen)>li:before{content:counter(listen,decimal-leading-zero);position:absolute;left:0;top:24px;color:var(--rust);font:500 1rem/1.5 ui-monospace,Menlo,monospace}
+main>ol:has(.quick-listen)>li strong span{display:block}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:.94rem}
+.tools a{color:var(--green)!important;font-weight:500!important}
+.quick-listen{background:var(--green);color:white;border:0;border-radius:4px;padding:10px 14px;font:inherit;font-weight:550;cursor:pointer}
+.quick-listen:hover{background:#173d3a}
+.quick-listen:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+audio.preview{display:block;width:100%;margin-top:12px;max-width:620px}
+@media(max-width:620px){
+main>ol:has(.quick-listen)>li{padding-left:0;padding-top:40px}
+main>ol:has(.quick-listen)>li:before{top:12px;font-size:.89rem}
+.tools{font-size:.865rem;gap:12px}
+.quick-listen{padding:10px 12px}
+}

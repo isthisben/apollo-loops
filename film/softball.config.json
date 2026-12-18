@@ -1,0 +1,41 @@
+{
+  "id": "softball",
+  "title": "Hey, Ed.",
+  "mission": 13,
+  "context": "Mission Control",
+  "channels": 1,
+  "width": 1080,
+  "height": 1280,
+  "fps": 30,
+  "duration": 28.6,
+  "posterTime": 10.25,
+  "events": [
+    {"scene": "softball", "feed": "5", "from": 3.98, "to": 17.38},
+    {"scene": "left", "feed": "5", "from": 3.68, "to": 10.68, "jump": "5 minutes later"},
+    {"scene": "at-home", "feed": "5", "from": 3.97, "to": 12.17, "jump": "34 minutes later"}
+  ],
+  "scenes": [
+    {"id": "security", "start": 0, "end": 3.5, "reviewAt": 1.75, "photo": "S70-35012", "crop": [0.48, 0.51, 1.02]},
+    {"id": "spelling", "start": 3.5, "end": 9.1, "reviewAt": 5.4, "photo": "S70-35012", "crop": [0.7, 0.54, 1.36]},
+    {"id": "emergency", "start": 9.1, "end": 13.4, "reviewAt": 12, "photo": "S70-34902", "crop": [0.47, 0.53, 1.02]},
+    {"id": "game", "start": 13.4, "end": 20.4, "reviewAt": 16.8, "photo": "S70-35014", "crop": [0.47, 0.54, 1.02]},
+    {"id": "ed", "start": 20.4, "end": 25.266666666666666, "reviewAt": 22.55, "photo": "S70-35012", "crop": [0.48, 0.51, 1.02]},
+    {"id": "cant-talk", "start": 25.266666666666666, "end": 28.6, "reviewAt": 26.55, "photo": "as13-59-8500", "crop": [0.51, 0.59, 1.02]}
+  ],
+  "lines": [
+    [0, 3, "Uh, Security, this is Jim Fucci\nout here at the Manned\nSpacecraft Center."],
+    [3, 6.12, "— Right.\nI’m trying to get in touch\nwith an Ed Fendell."],
+    [6.12, 9.07, "F–E–N–D–E–L–L."],
+    [9.07, 11.55, "And I believe\nhe’s playing softball,"],
+    [11.55, 13.4, "and this is an emergency call."],
+    [13.4, 16.05, "Uh, Mr. Fendell,\nhe left already."],
+    [16.05, 18.55, "The game’s already over\nabout fifteen minutes."],
+    [18.55, 20.4, "Okay, thank you so much\nfor trying."],
+    [20.4, 21.67, "Hey, Ed.\n— Yeah."],
+    [21.67, 22.8, "What you doing?"],
+    [22.8, 25.266666666666666, "Well, … just got home. Why?\n— … Why don’t you come out here?"],
+    [25.266666666666666, 26.29, "What’s the problem?"],
+    [26.29, 27.04, "Can’t talk."],
+    [27.04, 28.6, "Okay, I’ll be out. Thank you."]
+  ]
+}

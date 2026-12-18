@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Listen to Apollo 11 and 13 Mission Control support loops. Compare two channels at the same mission second and check every excerpt against the archive.">
+<title>The other loops · Apollo 11 &amp; 13</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<a href="#reading" class="skip">Skip to recording</a>
+<header class="mast">
+ <div><h1>The other loops</h1><p>Apollo 11 &amp; 13 &nbsp; / &nbsp; Mission Control recordings</p></div>
+ <div class="summary"><span id="counts"></span><span class="methods"><a class="highlights" href="FINDINGS.html">Ten to hear first</a><button type="button" class="link" id="openSearch" aria-label="Search transcripts">Search</button><button type="button" class="link" id="openGuide">About</button></span></div>
+</header>
+<div id="layout">
+ <aside id="catalog">
+  <div class="shelf"><h2>Listening order</h2><label><span class="sr">Filter by mission</span><select id="mission"><option value="">All missions</option><option value="11">Apollo 11</option><option value="13">Apollo 13</option></select></label></div>
+  <div class="mobileJump"><label for="jump">Recording</label><select id="jump"></select></div>
+  <nav aria-label="Ranked findings" id="ranked"></nav>
+  <p class="sideNote">Public NASA recordings, selected and synchronized. No voice recreation or added sound.</p>
+ </aside>
+ <main id="reading" tabindex="-1">
+  <article>
+   <div id="kicker"></div>
+   <h2 id="storyTitle"></h2>
+   <p class="intro" id="intro"></p>
+   <nav id="chapters" aria-label="Excerpts for this finding"></nav>
+   <div id="chapterCompact"><span>Excerpt</span><select id="quickChapter" aria-label="Select excerpt"></select><button id="backCut" type="button" aria-label="Previous excerpt in this finding">←</button><button id="nextCut" type="button" aria-label="Next excerpt in this finding">→</button></div>
+   <div id="desk">
+    <div class="recHead"><h3 id="cut"></h3><span class="clock">GET <output id="get">000:00:00</output></span></div>
+    <div class="controls">
+     <select id="which" aria-label="Playback channel or stereo comparison"></select>
+     <a id="original" class="link" rel="noopener noreferrer" target="_blank">Original tape ↗</a>
+    </div>
+    <div id="player"><audio id="audio" aria-label="Play or pause NASA recording" controls preload="metadata"></audio></div>
+    <div class="below"><span id="hint"></span><button type="button" class="link" id="highlight" hidden></button><a id="download" href="" download>Save audio</a></div>
+    <div id="error" role="alert" hidden></div>
+    <div id="localMix" hidden><label>To play this pair from disk, choose the extracted <b>clips</b> folder. The browser reads the two MP3s locally. <input id="folder" type="file" webkitdirectory multiple></label></div>
+   </div>
+   <section id="mainloop"><h3>At the same time</h3><p id="context"></p></section>
+   <div class="cueHeader"><h3>Selected transcript</h3><div class="cueOptions"><label><input id="only" type="checkbox"> Playing channels only</label><label><input id="follow" type="checkbox" checked> Follow playback</label></div></div>
+   <p class="instruction">Click a line to hear it. The numbers identify recorded feeds. Times are approximate GET.</p>
+   <div id="lines"></div>
+   <p id="listenNote"></p>
+   <section class="after"><h3>What to listen for</h3><p id="why"></p><h3>What was already public</h3><p id="prior"></p><div id="refs"></div></section>
+   <section id="sourceSection"><div class="cueHeader"><h3>Original recordings</h3><a href="evidence/sources.csv">Source table</a></div>
+    <p class="instruction">The player slot, tape channel and archive item can differ. The verifier can recover the exact WAV cut from the archive. Full recordings can exceed 2 GB. Some browsers start them at the beginning.</p><div id="sources"></div></section>
+   <nav id="forward" aria-label="More recordings"></nav>
+  </article>
+ </main>
+</div>
+<footer>NASA · Internet Archive · Apollo in Real Time &nbsp; / &nbsp; <a href="evidence/METHODS.html">Method</a> · <a href="evidence/CROSSCHECKS.html">Public record</a> · <a href="evidence/transcript.csv">Transcript CSV</a> · <a href="evidence/receipts.json">Sample offsets</a> · <a href="https://github.com/isthisben/apollo-loops">GitHub</a></footer>
+<dialog id="guide" aria-labelledby="guideHead"><form method="dialog"><button class="dismiss">Close</button></form>
+ <h2 id="guideHead">About the tapes</h2><div id="auditText"></div>
+ <h3>Listening</h3>
+ <p>The cleaned copies correct timing and reduce steady noise. Choose Original tape for the source WAV. The player builds most stereo pairs on demand from two local MP3s. In stereo, one recording goes to each ear. A feed can contain voices from several circuits.</p>
+ <p>GET counts hours, minutes and seconds from launch. Allow a few seconds against published logs. The transcript selects continuous phrases. Brackets mark unclear speech. Names and punctuation are editorial.</p>
+ <h3>How to verify a line</h3><p>Choose the line. Choose Original tape to compare the recording. Find the filename and exact byte interval in Original recordings. The <a href="evidence/verify.py" download>Python verifier</a> can fetch the exact WAV cut and compare its samples with the archive receipt. Run <code>python3 evidence/verify.py --restore-raw --scene gone</code> for an example.</p>
+ <p><a href="evidence/METHODS.html">Methods and scope</a> · <a href="evidence/CROSSCHECKS.html">What was already known</a> · <a href="FINDINGS.html">Ten to hear first and full text</a></p>
+</dialog>
+<dialog id="searchBox" aria-labelledby="findTitle">
+ <form method="dialog"><button class="dismiss">Close</button></form>
+ <h2 id="findTitle">Search the tapes</h2>
+ <input id="query" type="search" aria-label="Search selected transcripts" autocomplete="off" placeholder="Try “liftoff plan” or “softball”" autofocus>
+ <p id="matchCount" role="status"></p>
+ <div id="matches"></div>
+ <button type="button" class="link" id="moreMatches" hidden>Show more</button>
+</dialog>
+<noscript><p>Open <a href="FINDINGS.html">the findings</a> for all direct audio links. This explorer uses local JavaScript.</p></noscript>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*PLAYER*/</script>
+</body></html>

@@ -1,0 +1,8 @@
+# Preserve release checksums across checkouts, including CSV line endings.
+* -text
+*.mp3 binary
+*.jpg binary
+*.gz binary
+# CSV exports use CRLF. Two trailing spaces mark hard breaks in the listening guide.
+*.csv whitespace=cr-at-eol
+FINDINGS.md whitespace=-blank-at-eol

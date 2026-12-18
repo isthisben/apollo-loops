@@ -1,0 +1,35 @@
+{
+  "11": {
+    "tracks": 50,
+    "qualified_half_seconds": 50125,
+    "CAPCOM_hit": 15366,
+    "Flight_hit": 9210,
+    "any_hit": 22382,
+    "neither": 27743,
+    "planned": 1988,
+    "complete": 1988,
+    "seconds": 32932.5
+  },
+  "0": {
+    "tracks": 101,
+    "qualified_half_seconds": 244565,
+    "CAPCOM_hit": 129842,
+    "Flight_hit": 110712,
+    "any_hit": 158651,
+    "neither": 85914,
+    "planned": 6743,
+    "complete": 6743,
+    "seconds": 103495.5
+  },
+  "13": {
+    "tracks": 51,
+    "qualified_half_seconds": 194440,
+    "CAPCOM_hit": 114476,
+    "Flight_hit": 101502,
+    "any_hit": 136269,
+    "neither": 58171,
+    "planned": 4755,
+    "complete": 4755,
+    "seconds": 70563.0
+  }
+}

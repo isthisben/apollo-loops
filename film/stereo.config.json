@@ -1,0 +1,160 @@
+{
+  "id": "stereo",
+  "title": "Two conversations",
+  "mission": 13,
+  "context": "Mission Control",
+  "channels": 2,
+  "width": 1080,
+  "height": 1280,
+  "fps": 30,
+  "duration": 16.2,
+  "posterTime": 11.62,
+  "events": [
+    {
+      "scene": "gone",
+      "feed": "mix-16-19",
+      "from": 36.39,
+      "to": 52.59,
+      "labels": [
+        "Oxygen pressure",
+        "Return burn"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "pressure",
+      "start": 0,
+      "end": 4.3,
+      "reviewAt": 2.2,
+      "photo": "S70-34902",
+      "crop": [
+        0.5,
+        0.48,
+        1.02
+      ]
+    },
+    {
+      "id": "return",
+      "start": 4.3,
+      "end": 7.6,
+      "reviewAt": 6.69,
+      "photo": "S70-34902",
+      "crop": [
+        0.5,
+        0.48,
+        1.02
+      ]
+    },
+    {
+      "id": "rate",
+      "start": 7.6,
+      "end": 10.8,
+      "reviewAt": 8.45,
+      "photo": "S70-35014",
+      "crop": [
+        0.53,
+        0.46,
+        1.03
+      ]
+    },
+    {
+      "id": "deadlines",
+      "start": 10.8,
+      "end": 16.2,
+      "reviewAt": 14.1,
+      "photo": "S70-35014",
+      "crop": [
+        0.53,
+        0.46,
+        1.03
+      ]
+    }
+  ],
+  "lines": [
+    [
+      0,
+      1.97,
+      "If we can’t, uh,\nsave that pressure,",
+      0
+    ],
+    [
+      1.97,
+      4.38,
+      "we’re gonna lose\nthis third fuel cell.",
+      0
+    ],
+    [
+      6.39,
+      7.68,
+      "Uh, Larry?   — Go.",
+      0
+    ],
+    [
+      7.68,
+      10.78,
+      "You better get me a rate\non, uh, pressure.",
+      0
+    ],
+    [
+      10.78,
+      12.87,
+      "Tell me when I’m gonna lose it.",
+      0
+    ],
+    [
+      12.87,
+      14.18,
+      "Okay.",
+      0
+    ],
+    [
+      0.68,
+      2.07,
+      "Yeah. It’s gonna cost …",
+      1
+    ],
+    [
+      2.07,
+      4.39,
+      "just about all the gas\nwe got undocked.",
+      1
+    ],
+    [
+      4.39,
+      6.61,
+      "Undocked?\n— At sixty hou—at fifty-nine hours.",
+      1
+    ],
+    [
+      6.61,
+      9.33,
+      "Yeah. Okay, there’s\nno chance of doing that, …",
+      1
+    ],
+    [
+      9.33,
+      10.63,
+      "That’s pretty close to it.",
+      1
+    ],
+    [
+      10.63,
+      12.63,
+      "Yeah, I mean, it’s absolutely none.",
+      1
+    ],
+    [
+      12.63,
+      15.1,
+      "These guys can’t solve that\nproblem in two hours.",
+      1
+    ],
+    [
+      15.1,
+      16.2,
+      "I don’t think so either.",
+      1
+    ]
+  ]
+}

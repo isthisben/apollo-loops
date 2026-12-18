@@ -1,0 +1,40 @@
+{
+  "slug": "odyssey",
+  "start": "142:46:00",
+  "duration": 16,
+  "m": 13,
+  "slot": 14,
+  "clean": "odyssey.mp3",
+  "clean_sha256": "b671fca33705519241d955616d6b7a834731f14a14c5105e1573b151beb27230",
+  "source_time_url": "https://archive.org/download/A13_T927_HR1U_CH6.wav/A13_T927_HR1U_CH14.wav#t=42780.628125,42796.628125",
+  "url": "https://archive.org/download/A13_T927_HR1U_CH6.wav/A13_T927_HR1U_CH14.wav",
+  "sr": 16000,
+  "i0": 684490050,
+  "i1": 684746050,
+  "byte0": 1368981264,
+  "byte1": 1369493263,
+  "pcm_sha256": "a29f74f79abc6c21ea87c91526ad1e3a10a140ddd272585bc58ff6c4d622e315",
+  "total": 1510726688,
+  "method": "evidence/rebuild.py enhance(raw, 13) and encode(..., 48) on signed 16-bit mono samples divided by 32768. Same clock offset as the adjacent return loop on recorder T927.",
+  "journal": "https://apollojournals.org/afj/ap13fj/29day6-returnhome.html#1424608",
+  "cues": [
+    {
+      "a": 4.76,
+      "b": 7.26,
+      "s": 14,
+      "w": "Odyssey, Houston, standing by. Over."
+    },
+    {
+      "a": 9.77,
+      "b": 10.94,
+      "s": 14,
+      "w": "Okay, Joe."
+    },
+    {
+      "a": 13.37,
+      "b": 14.95,
+      "s": 14,
+      "w": "Okay. We read you, Jack."
+    }
+  ]
+}

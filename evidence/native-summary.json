@@ -1,0 +1,41 @@
+{
+  "summary": "A separate check used 105 original recorder WAVs, including four timecode tracks. It covers 16 minutes around Apollo 11’s descent and 62 minutes around Apollo 13’s accident. I ran speech detection on 66 h 02 min of those tracks. This overlaps the wider screen and is counted separately.",
+  "files": 105,
+  "timecodes": 4,
+  "ranges": 526,
+  "bytes_with_handles": 10902410400,
+  "scored_seconds": 237720,
+  "detected_seconds": 103999.52,
+  "fingerprints": 664,
+  "missions": {
+    "11": {
+      "start": "102:31:30",
+      "stop": "102:47:30",
+      "minutes": 16,
+      "files": 52,
+      "clocks": 2,
+      "annot": 2,
+      "console": 48,
+      "scored": 50,
+      "digital_zero": 0,
+      "ranged_bytes": 4562762400,
+      "scored_seconds": 48000,
+      "detected": 20874.688
+    },
+    "13": {
+      "start": "055:53:00",
+      "stop": "056:55:00",
+      "minutes": 62,
+      "files": 53,
+      "clocks": 2,
+      "annot": 2,
+      "console": 49,
+      "scored": 51,
+      "digital_zero": 2,
+      "ranged_bytes": 6339648000,
+      "scored_seconds": 189720,
+      "detected": 83124.832
+    }
+  },
+  "unready": []
+}

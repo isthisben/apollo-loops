@@ -1,0 +1,30 @@
+{
+  "name": "other-loops-film",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "stills": "node --import tsx scripts/render.mjs stills",
+    "draft": "node --import tsx scripts/render.mjs draft",
+    "render": "node --import tsx scripts/render.mjs final",
+    "verify": "node scripts/verify.mjs",
+    "check": "tsc --noEmit && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "5.2.6",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/source-serif-4": "5.3.2",
+    "@napi-rs/canvas": "1.2.1",
+    "pngjs": "7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

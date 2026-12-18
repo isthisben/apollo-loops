@@ -1,0 +1,261 @@
+{
+  "windows": {
+    "landing": {
+      "nominal": {
+        "slots": 48,
+        "seconds": 181440,
+        "speech": 65034.656,
+        "asr": 156056
+      },
+      "distinct": {
+        "slots": 48,
+        "seconds": 181440,
+        "speech": 65034.656,
+        "asr": 156056
+      }
+    },
+    "oxygen": {
+      "nominal": {
+        "slots": 48,
+        "seconds": 288000,
+        "speech": 128179.328,
+        "asr": 235747
+      },
+      "distinct": {
+        "slots": 45,
+        "seconds": 270000,
+        "speech": 124734.272,
+        "asr": 235747
+      }
+    },
+    "gauge": {
+      "nominal": {
+        "slots": 23,
+        "seconds": 53820,
+        "speech": 12193.376,
+        "asr": 30579
+      },
+      "distinct": {
+        "slots": 23,
+        "seconds": 53820,
+        "speech": 12193.376,
+        "asr": 30579
+      }
+    },
+    "transfer": {
+      "nominal": {
+        "slots": 40,
+        "seconds": 206400,
+        "speech": 117614.144,
+        "asr": 186116
+      },
+      "distinct": {
+        "slots": 39,
+        "seconds": 201240,
+        "speech": 114331.424,
+        "asr": 186116
+      }
+    },
+    "ice": {
+      "nominal": {
+        "slots": 28,
+        "seconds": 73920,
+        "speech": 34585.216,
+        "asr": 70142
+      },
+      "distinct": {
+        "slots": 28,
+        "seconds": 73920,
+        "speech": 34585.216,
+        "asr": 70142
+      }
+    },
+    "return": {
+      "nominal": {
+        "slots": 27,
+        "seconds": 37260,
+        "speech": 8966.464,
+        "asr": 28481
+      },
+      "distinct": {
+        "slots": 27,
+        "seconds": 37260,
+        "speech": 8966.464,
+        "asr": 28481
+      }
+    },
+    "ascent": {
+      "nominal": {
+        "slots": 48,
+        "seconds": 57600,
+        "speech": 18134.144,
+        "asr": 50778
+      },
+      "distinct": {
+        "slots": 48,
+        "seconds": 57600,
+        "speech": 18134.144,
+        "asr": 50778
+      }
+    },
+    "eva": {
+      "nominal": {
+        "slots": 35,
+        "seconds": 44100,
+        "speech": 15574.816,
+        "asr": 41710
+      },
+      "distinct": {
+        "slots": 35,
+        "seconds": 44100,
+        "speech": 15574.816,
+        "asr": 41710
+      }
+    },
+    "breaker": {
+      "nominal": {
+        "slots": 19,
+        "seconds": 37620,
+        "speech": 6630.912,
+        "asr": 17276
+      },
+      "distinct": {
+        "slots": 19,
+        "seconds": 37620,
+        "speech": 6630.912,
+        "asr": 17276
+      }
+    },
+    "snap": {
+      "nominal": {
+        "slots": 20,
+        "seconds": 40800,
+        "speech": 19195.584,
+        "asr": 36920
+      },
+      "distinct": {
+        "slots": 20,
+        "seconds": 40800,
+        "speech": 19195.584,
+        "asr": 36920
+      }
+    },
+    "handover": {
+      "nominal": {
+        "slots": 16,
+        "seconds": 39360,
+        "speech": 14652.192,
+        "asr": 25348
+      },
+      "distinct": {
+        "slots": 16,
+        "seconds": 39360,
+        "speech": 14652.192,
+        "asr": 25348
+      }
+    },
+    "burnarc": {
+      "nominal": {
+        "slots": 48,
+        "seconds": 86400,
+        "speech": 19380.032,
+        "asr": 52660
+      },
+      "distinct": {
+        "slots": 48,
+        "seconds": 86400,
+        "speech": 19380.032,
+        "asr": 52660
+      }
+    },
+    "arcearly": {
+      "nominal": {
+        "slots": 15,
+        "seconds": 6300,
+        "speech": 1516.768,
+        "asr": 3876
+      },
+      "distinct": {
+        "slots": 15,
+        "seconds": 6300,
+        "speech": 1516.768,
+        "asr": 3876
+      }
+    },
+    "arclate": {
+      "nominal": {
+        "slots": 15,
+        "seconds": 30600,
+        "speech": 16344.768,
+        "asr": 28160
+      },
+      "distinct": {
+        "slots": 15,
+        "seconds": 30600,
+        "speech": 16344.768,
+        "asr": 28160
+      }
+    },
+    "replay": {
+      "nominal": {
+        "slots": 48,
+        "seconds": 169920,
+        "speech": 81016.928,
+        "asr": 141650
+      },
+      "distinct": {
+        "slots": 45,
+        "seconds": 159300,
+        "speech": 78978.336,
+        "asr": 141650
+      }
+    },
+    "docking": {
+      "nominal": {
+        "slots": 48,
+        "seconds": 92160,
+        "speech": 25392.704,
+        "asr": 74052
+      },
+      "distinct": {
+        "slots": 48,
+        "seconds": 92160,
+        "speech": 25392.704,
+        "asr": 74052
+      }
+    }
+  },
+  "nominal": {
+    "slots": 526,
+    "seconds": 1445700,
+    "speech": 584412.032,
+    "asr": 1179551
+  },
+  "distinct": {
+    "slots": 519,
+    "seconds": 1411920,
+    "speech": 575645.664,
+    "asr": 1179551
+  },
+  "blank": 4,
+  "duplicates": 5,
+  "missions": {
+    "11": {
+      "slots": 340,
+      "seconds": 690300,
+      "speech": 236441.792,
+      "asr": 556978
+    },
+    "13": {
+      "slots": 179,
+      "seconds": 721620,
+      "speech": 339203.872,
+      "asr": 622573
+    }
+  },
+  "planned": 45448,
+  "complete": 45448,
+  "missing": 0,
+  "input_seconds": 1264355,
+  "union_seconds": 1179551
+}

@@ -1,0 +1,40 @@
+{
+  "id": "liftoff",
+  "title": "What is the number?",
+  "mission": 11,
+  "context": "Mission Control",
+  "channels": 1,
+  "width": 1080,
+  "height": 1280,
+  "fps": 30,
+  "duration": 33.7,
+  "posterTime": 1.7,
+  "events": [
+    {"scene": "asc-support", "feed": "20", "from": 32.8, "to": 56.6},
+    {"scene": "asc-support", "feed": "20", "from": 75.56, "to": 85.46, "jump": "19 seconds later"}
+  ],
+  "scenes": [
+    {"id": "eagle", "start": 0, "end": 2.9, "reviewAt": 1.6, "photo": "as11-40-5927", "crop": [0.5, 0.4, 0.86]},
+    {"id": "planning", "start": 2.9, "end": 8.7, "reviewAt": 6.2, "photo": "S69-39593", "crop": [0.48, 0.54, 1.02]},
+    {"id": "surface", "start": 8.7, "end": 13.8, "reviewAt": 11.8, "photo": "as11-40-5917", "crop": [0.37, 0.49, 1.06]},
+    {"id": "sims", "start": 13.8, "end": 23.8, "reviewAt": 17.4, "photo": "S69-39593", "crop": [0.6, 0.67, 1.46]},
+    {"id": "number", "start": 23.8, "end": 29.2, "reviewAt": 26.4, "photo": "as11-40-5927", "crop": [0.5, 0.4, 0.86]},
+    {"id": "answer", "start": 29.2, "end": 33.7, "reviewAt": 32.8, "photo": "as11-40-5927", "crop": [0.5, 0.4, 0.86]}
+  ],
+  "lines": [
+    [0, 2.83, "Well, we’re still not sure."],
+    [2.83, 4.32, "But wait a minute."],
+    [4.32, 7.7, "You know, we gotta generate\na nominal liftoff plan here."],
+    [7.7, 9.05, "And you can’t—\nYeah, I, I understand."],
+    [9.05, 11.5, "You can’t come up after having\nbeen sitting on the lunar surface"],
+    [11.5, 13.83, "for all these hours\nand say you’re not sure."],
+    [13.83, 16.42, "This thing should’ve been\nworked out weeks ago"],
+    [16.42, 17.69, "when we were running sims."],
+    [17.69, 20.18, "You can’t just figure\nthat out today."],
+    [20.18, 21.27, "Well, I don’t know."],
+    [21.27, 23.8, "I don’t know why the problem\nnever came up during sims."],
+    [23.8, 29.16, "Okay. What is the number?"],
+    [29.16, 31.98, "Well, right now it looks like …\nmaybe his number’s right."],
+    [31.98, 33.7, "I’m not— I’m not sure."]
+  ]
+}

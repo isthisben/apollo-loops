@@ -1,0 +1,99 @@
+mission,kind,slot,label,rows,url,sha256
+11,edited index,,public timeline incl. commentary,14612,https://apolloinrealtime.org/11/indexes/utteranceData.csv,919d310ade9e6c479f2daec581c1949a5234d6c3630c900bb640ec0440b02391
+13,edited index,,public timeline incl. commentary,17246,https://apolloinrealtime.org/13/indexes/utteranceData.csv,e2938f41f2f953d2d65de4bdc392c709e97effed9a339f32ca0a603d5a5c2324
+11,automatic channel index,2,FOD,68795,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH2_transcript.txt,3601b6f43a6fad5929a8d2b606fae537e1410c14634eedeb22c8ac57211d3f68
+11,automatic channel index,3,MSN DIR,58750,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH3_transcript.txt,dd6f377aa68b886f79d70307a71ee45e5addbba5d31b6cda516ff5150d53fc04
+11,automatic channel index,5,OPS & PRO,129673,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH5_transcript.txt,dc48b2dee93110995e0d5a23db0ff5a6570480249075304b7ce1b1ff9398acfa
+11,automatic channel index,6,ASST FD,95336,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH6_transcript.txt,85ab9b06d0420d0ed167b73dccfdd8b1d7e48ccf45c1f971008a2a6b202bf8b7
+11,automatic channel index,7,FLIGHT-L,71411,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH7_transcript.txt,640f08f435da8eeb07ee2b2a6c99a25ae96af57681d65fb35a154704bed51931
+11,automatic channel index,8,FLIGHT-R,105351,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH8_transcript.txt,fc91bc1418d5e39f9c2c1b1e10623feb737c362cae19314748bfeb00401cbf10
+11,automatic channel index,9,FAO,149186,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH9_transcript.txt,07cb1fcc66083093fbb499907aa0195c20252e554f790e8994e890c2180c5c47
+11,automatic channel index,11,NETWORK,155507,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH11_transcript.txt,4bd0f681d59c471810829e32d8e228b19324d9133ec2ab8f8a74980ea49a3db0
+11,automatic channel index,12,SURGEON,67315,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH12_transcript.txt,b740555f0a7563b3a39b8989c4f2268ffcf4c105b09a7ce22a7daa8e781f20d1
+11,automatic channel index,13,SURGEON-R,93648,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH13_transcript.txt,bc7a6bca2901be879fe1453460bd6df394d9b13a61c1a65e6b17f4f62be6fc86
+11,automatic channel index,14,CAPCOM,58603,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH14_transcript.txt,751941d63d36ebabdd4d94b382cfea7019b84b2e36b7f7376182fb58085beb78
+11,automatic channel index,15,CAPCOM-R,80737,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH15_transcript.txt,9e2962ef6fbd096c9328caf871166c2fe043bfa4e0d4e675352bcd6a10d380fa
+11,automatic channel index,16,INCO,136523,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH16_transcript.txt,5c0f12536a260c9616f5515a33798d53f4d4c4e40d4406dbb4040c3b700cbed6
+11,automatic channel index,17,EECOM,116885,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH17_transcript.txt,bacd487576783f8e36ffd15963b7ba1e3695d6aba48ffcc2026cc9d73661ac55
+11,automatic channel index,18,GNC,113575,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH18_transcript.txt,7d853ba9d1d75fae04ac894c7d1fc19ce5162895fc1c9a20f22e404f3176a127
+11,automatic channel index,19,RETRO,169149,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH19_transcript.txt,71ccada9897162493f391a520dd45ef9da16ade5c134278a544edce7f2c95db4
+11,automatic channel index,20,FIDO,154062,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH20_transcript.txt,7ebdc756c22fa18adc0ea70f60294973a486394182000a9240f144c0dfbb831b
+11,automatic channel index,21,GUIDO,139927,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH21_transcript.txt,364b2f8dc88e5f9116b5eb2760938967051eb7a847c33b229254c13f6922bf7e
+11,automatic channel index,22,GUIDO-R,114690,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH22_transcript.txt,31eb1a74d5d0a1d0ac2b998b21a856d1280e128cec766e584024de58935f71c6
+11,automatic channel index,23,CCATS LD,118773,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH23_transcript.txt,fa8ef1253ef3c9cd242dc7a2279e1e3587ceaab38d9ac986a3aeb99a8c50070c
+11,automatic channel index,24,CCATS RTC,140177,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH24_transcript.txt,8098296cbb09cc90d69f77754b515383c8d2f323e701d492cd2ad95468598909
+11,automatic channel index,25,CCATS CMD,136185,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH25_transcript.txt,cc5dc33fe6f13a7f4bc92933df803eda10b455f8698f39a8ab876fa61ebda24a
+11,automatic channel index,26,CCATS TIC,149943,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH26_transcript.txt,6903111446d87d955dcb598d3820c8d7f1d43106523c609e3ff87de00b03bcfb
+11,automatic channel index,27,CCATS TM,152550,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH27_transcript.txt,662bc9c6d968f99b73bdcff69858f1f016364d73138bc29df8a060c4c2bb785f
+11,automatic channel index,28,TRACK,140589,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH28_transcript.txt,9c5a48ad41877a67d9e77036ba167f06123b0bb2a86bcaeb7fdf9b9003dd9e53
+11,automatic channel index,29,TRACK-R,124911,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH29_transcript.txt,2cd3f3d82ce90c2dd8f4e26ba4f3ccb2dbdf6e5cd879b77a23aca15705482a48
+11,automatic channel index,32,RECOVERY,80088,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH32_transcript.txt,0a51edf01c6e5c7f38406d5d8503e12aecb60eaa7b0091d3d7a31b452ee2f0b0
+11,automatic channel index,33,RCVY ASST,86681,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH33_transcript.txt,19d5d2e347a1f36678e1441eb57776be9167edff90430f1bddc5283714cb0321
+11,automatic channel index,34,RCVY STUS,89021,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH34_transcript.txt,52ff5b863e691499e26d7fe6e4be335e9af7da2702b1a641c77e6c5dc75ddc6e
+11,automatic channel index,35,EVAL,62247,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH35_transcript.txt,002845f7db38d0148154cdc5b1e3279e0a819a0a2774b7c88434fa30b29e1756
+11,automatic channel index,42,COMM TECH,113220,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH42_transcript.txt,df201ab8d948db41f71693c1f0fc2fdb3d108f62e33aad75e2e4e9c8590e398f
+11,automatic channel index,43,COMM CTRL,126046,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH43_transcript.txt,10bd95828e7264237a62f2ab207bfa74c3ee42993af773a6c4c696585dc6b156
+11,automatic channel index,44,SPACE ENV,102005,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH44_transcript.txt,bad25c64cebd2c11a9c92fec0ca53b0eaaaf0369cf1766ac247be1023009523d
+11,automatic channel index,45,COMP SUP,147968,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH45_transcript.txt,64f488f15b945fb7fc92c7ace979e167b9c9890068818fd5c4757300a264ace6
+11,automatic channel index,46,SPAN,121374,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH46_transcript.txt,478a0f01e93d2b9355054571ecd779ca10c262b7c22a00f49e182ceb7166d0d5
+11,automatic channel index,47,BOOSTER,72243,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH47_transcript.txt,86851c117f8ac51089b6c70173f694fb801b0d9fe8fb9984515fa93f48e7c312
+11,automatic channel index,48,BOOSTER-C,56657,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH48_transcript.txt,630440b4a41b22043fae7c7c05f63c358e4ac5f5dfe9298c2416e972c4753a7b
+11,automatic channel index,49,BOOSTER-R,83782,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH49_transcript.txt,3d28a3c87d6587c6a4637f79b40a2a52b86150ee103fd88cdb783718554973a2
+11,automatic channel index,50,FLIGHT,48463,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH50_transcript.txt,c7e2290d1f65bb1b59ff7768aa809209017d7282c7c5843ea9eec73a965808b8
+11,automatic channel index,51,CONF LOOP,21334,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH51_transcript.txt,4b134c45e892f11e01b2d9d79aa32ef055bb98c09c3988cfb0633c8fcae86e6d
+11,automatic channel index,52,GOSS 2,22539,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH52_transcript.txt,3280cf9d583bbd0d23d3d7001bea56b769301c3e07169493207f413a8cca1613
+11,automatic channel index,53,EASEP,74090,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH53_transcript.txt,6fe022535f88d764eb55d4b1dc999853ab1b9125c849fdc40ad00c06e029a8c2
+11,automatic channel index,54,MOCR DYN,37897,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH54_transcript.txt,d3137a531acfa31061a9cb8d612edaa69e8aa5d8b2f673e09d9d3165874f584f
+11,automatic channel index,55,GOSS CONF,33220,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH55_transcript.txt,9cd9fe106b2d42af6f4197326c075f4ca34277aa0247a34cd7eb50a05cf7d8a4
+11,automatic channel index,56,GOSS 4,76510,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH56_transcript.txt,e39d4465ed1edfd7b11bf4f8a02abcaebf8f851bbcd06fe039e17e89ab1dc27b
+11,automatic channel index,57,CONTROL,93193,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH57_transcript.txt,b533f4f04db76f5960d0d3f939f07a838ada36cddfb71fec4719ace674cc23c0
+11,automatic channel index,58,TELCOM,105364,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH58_transcript.txt,716bfd165c15e7ab92748af0e1b41c9dca20540c2076105bedf9c8a639b53c2d
+11,automatic channel index,59,EXPMT AO,107424,https://media.apolloinrealtime.org/A11/MOCR_audio/transcripts/CH59_transcript.txt,b6a7a496cd2e7c1f556a6b31d3010e664d9f7a4b2811c170d37191b0d4e1f866
+13,automatic channel index,2,FOD,55315,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH2_transcript.txt,12a255e146b88b213b765ba1a9a1aa278c75beff2445fba4a751ba3cdcb6c2b4
+13,automatic channel index,3,MSN DIR,65549,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH3_transcript.txt,6661ae97cb36544d35700e283cd244f8a40f6437157b995725b1c1a671bb7232
+13,automatic channel index,5,PROCEDURES,114556,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH5_transcript.txt,f823f7ae724eb5040bfc93e215ff1045ca5819c1be04d6914d83642854f504ae
+13,automatic channel index,6,ASST FD,76212,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH6_transcript.txt,54c72ee730aee6037f7df9e04ef4667ee13d1e1b79a32f501d567cf78dd3a2c1
+13,automatic channel index,7,FLIGHT-L,59696,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH7_transcript.txt,4396aad07260e6df9a51ae9c34705c52e05a1aa46c8a63d809cf630bb52e3dae
+13,automatic channel index,8,FLIGHT-R,78172,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH8_transcript.txt,1c1e31ab8607d1e62a17c7a924b1dd963ef02da11b6a046a32c84605d54aded4
+13,automatic channel index,9,FAO,116627,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH9_transcript.txt,15678daebec9d17c8b7b6cacebd9098aaf2f6b1ec2f847037c9c408adf83a738
+13,automatic channel index,11,NETWORK,112692,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH11_transcript.txt,abfb97c52eb7d5681c4d16a14f0cba8e85875e6feaf2a526efe2207404d7da62
+13,automatic channel index,12,SURGEON,76306,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH12_transcript.txt,b406422991e78aa9001df11dd198f3b2872b9b7565ed8177c5091f50e044776f
+13,automatic channel index,13,SURGEON-R,68531,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH13_transcript.txt,92b013d89996d9ce866cdb3ac190b0bcc917ae449a912b22a9a3a3524694df1e
+13,automatic channel index,14,CAPCOM,56236,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH14_transcript.txt,7303c8702326fd04b5b5ccf4ddffd6b0dbcdd1d43d15909a34388506415c5f2a
+13,automatic channel index,15,CAPCOM-R,54967,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH15_transcript.txt,315d1237bc6fbe4c3c7dafcc50d5780bc0514bf86213f74bd515b6e06e97d865
+13,automatic channel index,16,CSM EECOM,72216,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH16_transcript.txt,13bec4897a0578c385a5b746dbfa1418b84d65b3645a5734e522087709e5dbec
+13,automatic channel index,17,POS EECOM,76818,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH17_transcript.txt,79464163bab4747480e3a821d81412ad9fad5b64e8dff2d8b908c82457515cfe
+13,automatic channel index,18,CSM GNC,84754,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH18_transcript.txt,76e6912aecda401ef19e02c8abbd7b54f565276e115840387fd1c349dbe7673c
+13,automatic channel index,19,RETRO,132189,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH19_transcript.txt,aee75813b1cafe4b5d30648448f56847cd62aaa257b647fc2b0eca33b90a31ab
+13,automatic channel index,20,FIDO,118420,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH20_transcript.txt,d5d9efaa99e32da47117482af1a6ad1cd6adb41cdf871a3cd7bbe419b780e073
+13,automatic channel index,21,GUIDO,105045,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH21_transcript.txt,f9ce3b52c72f49a7a5d06462d00ef7d7fc3ef0633b67aaa049edf34e235f1e79
+13,automatic channel index,22,GUIDO-R,100512,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH22_transcript.txt,d602e8742cee18a26365b924f9c3e59be7525df657c751c3c61a1d0e1de9e58f
+13,automatic channel index,23,CCATS LD,98362,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH23_transcript.txt,02ec245097f7aaf5cd6bb00c58ae1b67bb64b309615085b005866f40a5455503
+13,automatic channel index,24,CCATS RTC,102629,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH24_transcript.txt,f9f8a9e8f2b99c4f769f1ccdc16ac6ea7b64d3e383a0574b69744bae4bf49ee2
+13,automatic channel index,25,CCATS CMD,113683,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH25_transcript.txt,aaeef9fa256b4f5698f28a57355aa83a115ec56aade5483b4da3d84b5051a69e
+13,automatic channel index,26,CCATS TIC,123066,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH26_transcript.txt,3bd7c368ce2dbeea3b0d18f03a3d8a9ccece336ecca0227a0b011e09583989bf
+13,automatic channel index,27,CCATS TM,116225,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH27_transcript.txt,aa2ab2b980e2e01a6b9117712a194968eefb6ed8a56f394f95e9d402dc56bb7f
+13,automatic channel index,28,TRACK,99524,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH28_transcript.txt,3af40bd36d1ac14dc862320cb84e53eb0a317a68e5ce48337bfc151898f10d1e
+13,automatic channel index,29,TRACK-R,107833,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH29_transcript.txt,e2e8a2b7fcd8158cb7f10fb36ba376663b106a97e769a78e28e56434b61715cc
+13,automatic channel index,32,RECOVERY,71638,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH32_transcript.txt,aac288cb9d506f6bdfe02f2a82e0b3645c7049d5b22a579dce84d9e21e4b8ffa
+13,automatic channel index,33,RCVY ASST,73669,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH33_transcript.txt,712498267577eaab4836e76a5561d11b41eb1d8f6203a7ad80f1e9a3a56ef983
+13,automatic channel index,34,RCVY STUS,46076,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH34_transcript.txt,bfdeac18f06b01fd5cdabcde131770bc02b69be798d5514f6e069f8987bb3a3a
+13,automatic channel index,35,RCVY ST 2,57961,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH35_transcript.txt,82ecc23a1d61d4b45995bbf04aa49e06514af16e688856ae849d7fbcd13d7a0a
+13,automatic channel index,42,COMM TECH,105790,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH42_transcript.txt,3ef11420bf3ce4e2aa4a6b8b00925908c8adff8b6a23c2e22260d42f6d81bdd4
+13,automatic channel index,43,COMM CTRL,93545,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH43_transcript.txt,acd743ca69a0a96f06d2777534421bb3ebfb0cd29fb86d376b0b10e2a1586cde
+13,automatic channel index,44,SPACE ENV,90287,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH44_transcript.txt,dada77ac2bc4c22ac58ff445f8a63082a940365a1b47a8d38ae8ffb4d78c983d
+13,automatic channel index,45,COMP SUP,117319,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH45_transcript.txt,183a43cfbe199e6b59b3cee3f08eb8b402bf3305be6b9d814d82e394e41dd9aa
+13,automatic channel index,46,SPAN,93752,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH46_transcript.txt,4b2ee1b1d326005ac781305dd8a4d3b22fb256e1c60d416f027761d1fd3abea1
+13,automatic channel index,47,BOOSTER,63731,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH47_transcript.txt,eacab9fe8f4afec6080766bb0e1beccd5b3da0083beaeefe0ea0857130538532
+13,automatic channel index,48,BOOSTER-C,63340,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH48_transcript.txt,b1b810d8de965249f1e072d7fe935ee2461c402a2226284c4600aa6c8b80def5
+13,automatic channel index,49,BOOSTER-R,69180,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH49_transcript.txt,5db4f0def3ea22a17bc22606a4933ba74a64b482beea3c5d08c4f7278f56124e
+13,automatic channel index,50,FLIGHT,42533,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH50_transcript.txt,2dffb30a32245d331e262681f7a001ff22d754cc8a30b2abffa52cfa41641592
+13,automatic channel index,51,AFD CONF,7284,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH51_transcript.txt,0599f134bdb761fa062ed4826968b9ff63e711c588aead1edfe89869385994ad
+13,automatic channel index,52,GOSS 2,15895,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH52_transcript.txt,9c6e07d4e122af41a666c23a4e41c672bfdb209e5ba98e0154ed454670255a9f
+13,automatic channel index,53,INCO,96961,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH53_transcript.txt,c4fbc19edb661bca220f6343b72a658b4140b97c3ebb71b99534c9c71c253351
+13,automatic channel index,54,MOCR DYN,43603,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH54_transcript.txt,184857a215ac7fb98896a256a339ebc1de466eb59149759903f14d0dff45ba73
+13,automatic channel index,55,GOSS CONF,40150,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH55_transcript.txt,0597139e25fea9a43bbfbbeb76a16e2cd9ebb2e64751519280594eeb3695bfad
+13,automatic channel index,56,GOSS 4,58377,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH56_transcript.txt,30f74106ac5460d0d4fb31f78b9be7360c2a41897e4b77be978024c70b62cc44
+13,automatic channel index,57,LM GNC,89940,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH57_transcript.txt,522b558f1f6e55531c9c516a09a9b51f6d4a1707b387066015ba8911869450f6
+13,automatic channel index,58,TELMU,60785,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH58_transcript.txt,95144b88d47af3072de54f328c0f6bbf2c3b8c25b52d1b264d76f7c4d7320fff
+13,automatic channel index,59,EXPMT AO,77088,https://media.apolloinrealtime.org/A13/MOCR_audio/transcripts/CH59_transcript.txt,2ab034d7abc99ba4e3bc9d01b082d4d7bb677ebc8a83b3bd25d2ab03a0f5c50b

@@ -1,0 +1,18 @@
+[
+  {
+    "ch": 1,
+    "url": "https://archive.org/download/A11_T884_HR1U_CH1_18-39-15_01-56-57-2015-09-17Recording.wav/A11_T884_HR1U_CH1_18-39-15_01-56-57-2015-09-17Recording.wav",
+    "first": 579298334,
+    "last": 584149333,
+    "total": 2487240734,
+    "sha256": "b9693ec2f20a638e37478ac98da5b5aa4092c57ecc282bcfffcd2febf458aaa4"
+  },
+  {
+    "ch": 22,
+    "url": "https://archive.org/download/A11_T884_HR1U_CH22_18-39-15_01-56-57-2015-09-17Recording.wav/A11_T884_HR1U_CH22_18-39-15_01-56-57-2015-09-17Recording.wav",
+    "first": 579298334,
+    "last": 584149333,
+    "total": 2487240734,
+    "sha256": "9b80df294f1ba5cdffd9d667792e26080873270d9297f4370afd0e49d56bebf0"
+  }
+]
